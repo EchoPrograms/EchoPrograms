@@ -28,14 +28,14 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 05 December 2026 - To: 12 December 2026
+From: 06 December 2026 - To: 13 December 2026
 
-Total Time: 14 hrs 2 mins
+Total Time: 13 hrs 18 mins
 
-unknown   12 hrs 34 mins        ██████████████████████▒░░   88.76 %
-Python    1 hrs 13 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 %
-Scheme    0 hrs 17 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.02 %
-Shell     0 hrs 4 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 %
+unknown   11 hrs 50 mins        ██████████████████████░░░   88.15 %
+Python    1 hrs 13 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.13 %
+Scheme    0 hrs 17 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.13 %
+Shell     0 hrs 4 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 %
 ```
 
 <!--END_SECTION:waka-->
