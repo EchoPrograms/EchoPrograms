@@ -28,16 +28,16 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 December 2026 - To: 31 December 2026
+From: 25 December 2026 - To: 01 January 2027
 
-Total Time: 12 hrs 50 mins
+Total Time: 16 hrs 3 mins
 
-unknown    6 hrs 29 mins         ███████████▓░░░░░░░░░░░░░   46.06 %
-Python     5 hrs 4 mins          █████████░░░░░░░░░░░░░░░░   36.08 %
-Text       0 hrs 53 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.30 %
-Markdown   0 hrs 45 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.39 %
-Java       0 hrs 39 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 %
-Shell      0 hrs 12 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.50 %
+unknown    7 hrs 39 mins         ███████████░░░░░░░░░░░░░░   44.15 %
+Python     5 hrs 4 mins          ███████▒░░░░░░░░░░░░░░░░░   29.28 %
+Markdown   2 hrs 51 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.46 %
+Text       0 hrs 53 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.11 %
+Java       0 hrs 39 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 %
+Shell      0 hrs 12 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.22 %
 ```
 
 <!--END_SECTION:waka-->
